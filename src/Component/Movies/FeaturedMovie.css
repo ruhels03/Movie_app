@@ -1,0 +1,43 @@
+.featured {
+    height: 600px;
+    width: 100%;
+    margin-top: 0px;       
+    position: relative;     
+    display: flex;
+    align-items: center;    
+    padding-left: 60px;   
+    background-size: cover;
+    background-position: center;
+    z-index: 1;
+    cursor: pointer;
+  }
+  
+  .featured .featured-header {
+    cursor: pointer;
+    width: 500px;
+    position: relative; 
+    z-index: 2;       
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;     
+  }
+  .featured-header h2{
+    color: white;
+    font-size: 50px;
+    font-weight: bold;
+  }
+  .featured-info{
+    display: flex;
+    gap: 10px;
+    color: rgb(176, 174, 174);
+  
+  }
+  .featured-body p{
+    color: rgb(171, 169, 169);
+    
+  }
+ .btn{
+
+    font-size: 10px;
+    margin-left: 0px;
+    border-radius: 25px;
+    padding: 10px 15px ;
+ }

@@ -1,0 +1,91 @@
+.trailers-section {
+    margin-top: 40px;
+    padding: 20px;
+  }
+  
+  .trailers-title {
+    font-size: 22px;
+    font-weight: 600;
+    color: white;
+    margin-bottom: 15px;
+    margin-left: 80px;
+  }
+  
+  .main-trailer {
+    position: relative;
+    width: 100%;
+    max-width: 900px;
+    height: 380px;
+    margin: auto;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-top: 40px
+  }
+  
+  .main-trailer img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  .play-btn {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: white;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .trailer-thumbnails {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 25px;
+  }
+  
+  .thumb {
+    position: relative;
+    width: 130px;
+    height: 90px;
+    border-radius: 12px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.3s;
+  }
+  
+  .thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  .thumb:hover {
+    transform: scale(1.07);
+  }
+  
+  .thumb-play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .active-thumb {
+    box-shadow: 0 0 10px 3px #ff4747;
+  }
+  

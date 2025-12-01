@@ -1,0 +1,132 @@
+/* Footer.css */
+
+/* Layout to keep footer at bottom */
+html, body {
+    height: 100%;
+    margin: 0;
+    
+  }
+  
+  #root {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+  
+  main {
+    flex: 1;
+  }
+  
+  /* Footer styling */
+  #container {
+    color: #fff;
+    padding: 40px 10%;
+    width: 100%;
+  }
+  .first-letter{
+    color: #e30c0c;
+  }
+
+  #part1 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-bottom: 30px;
+  }
+
+  #companyinfo {
+    flex: 1 1 180px;
+    margin: 10px;
+    color:#ccc;
+    margin-left: 70px;
+  }
+  #explore{
+    flex: 1 1 200px;
+    margin: 10px;
+    color: #ccc;
+    margin-left: 400px;
+  }
+  #explore a {
+    text-decoration: none;
+  }
+  #visit{
+    flex: 1 1 200px;
+    margin: 10px;
+    color: #ccc;
+    margin-left: 0;
+  }
+  #visit a{
+    text-decoration: none;
+  }
+  #txt1{
+    font-weight: bold;
+    color: #ccc;
+  }
+  #txt2{
+    font-weight: bold;
+    color: #ccc;
+  }
+  
+  #sitelink {
+    font-size: 35px;
+    font-weight: bold;
+    color: #fefbfb;
+    text-decoration: none;
+  }
+  
+  #sitelink:hover {
+    color: #fff;
+  }
+  
+  .link {
+    display: flex;
+    position: relative;
+    color: #bbb;
+    text-decoration: none;
+    transition: color 0.3s;
+  }
+  
+  .link::after {
+    content: "";
+    position: absolute;
+    bottom: -3px; /* space below text */
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: #ff4b4b;
+    transition: width 0.3s ease;
+  }
+  
+  .link:hover::after {
+    width: 100%;
+  }
+  
+  
+  .text {
+    margin: 3px 0;
+    color: #ccc;
+  }
+  
+  
+  
+  #part2 {
+    border-top: 1px solid #333;
+    text-align: center;
+    padding: 15px 0;
+    color: #888;
+    font-size: 14px;
+  }
+  
+  
+  /* Responsive adjustments */
+  @media (max-width: 768px) {
+    #part1 {
+      flex-direction: column;
+      text-align: center;
+    }
+  
+    .social-icons {
+      margin-top: 10px;
+    }
+  }
+  
